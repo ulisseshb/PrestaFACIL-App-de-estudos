@@ -258,6 +258,10 @@ header img.logo:active {
     background-color: var(--cor-light);
 }
 
+#materias {
+    margin-bottom: 100px;
+}
+
 #materias>table {
     margin: 0 auto 0 auto;
     margin-top: 150px;
